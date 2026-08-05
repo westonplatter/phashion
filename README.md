@@ -36,6 +36,7 @@ Linux
 - libjpeg-dev
 - libpng-dev
 - libsqlite3-dev
+- imagemagick
 
 Mac
 - [imagemagick](http://www.imagemagick.org/)
